@@ -39,6 +39,6 @@ Sonuç her thread sayısında seri sürümle aynı çıktı. İki çalıştırma
 
 ## Yorum
 
-- **Hızlanma neden 8'e ulaşmıyor?** M2'nin 8 çekirdeğinden 4'ü daha yavaş olan verimlilik çekirdeği. Varsayılan dağıtımda her thread eşit sayıda eleman aldığı için toplam süreyi yavaş çekirdeklerin bitirme zamanı belirliyor.
-- **Bellek sınırına gelindi mi?** Döngü eleman başına yalnızca bir toplama ve bir karşılaştırma yaptığı için süre büyük ölçüde diziyi okumaya gidiyor. 8 thread'de 400 MB'lık dizi 0,0110 s'de okunuyor, yani yaklaşık 36 GB/s. Deneyin 5. adımında bu makinenin bellek bant genişliği yaklaşık 70 GB/s ölçülmüştü; bu yüzden burada henüz bant genişliği sınırına gelinmedi. Bant genişliği daha düşük bir makinede aynı kodun hızlanması daha az thread'de durabilir.
-- **Ortalamanın son basamakları:** Program `%.15f` ile yazdırıldığında ortalama 1, 2, 3, 6 ve 7 thread'de `49.950000000000003`, 4, 5 ve 8 thread'de `49.950000000000010` çıktı. Reduction kısmi toplamları sonda birleştirdiği için toplama sırası thread sayısına göre değişiyor ve `double` toplamada sıra yuvarlama hatasını etkiliyor. Fark 10⁻¹⁴ mertebesinde ve programın kullandığı `%.6f` biçiminde görünmüyor, yani bir hata değil.
+- 8 thread'de hızlanma 5,72×'te kaldı. M2'nin 4 çekirdeği yavaş verimlilik çekirdeği olduğu için iş eşit bölününce hızlı çekirdekler onları bekliyor.
+- 8 thread'de okuma hızı ~36 GB/s; makinenin bant genişliği ~70 GB/s olduğundan henüz bellek sınırına gelinmedi.
+- Ortalamanın son basamakları (10⁻¹⁴ düzeyi) thread sayısına göre değişiyor. Reduction toplama sırasını değiştirdiği için bu normal.
