@@ -26,7 +26,7 @@ macOS'ta Homebrew GCC ile `gcc` yerine `gcc-16` kullanılır.
 
 ## Sonuçlar
 
-Apple M2 (4P + 4E çekirdek), GCC 16.2.0, macOS 15.6.1, şarjda ve Düşük Güç Modu kapalı.
+Apple M2 (4P + 4E çekirdek), GCC 16.2.0, macOS 15.6.1, şarjda.
 
 | Thread | Süre (s) | Hızlanma | Ortalama | En büyük |
 |---|---|---|---|---|
@@ -35,4 +35,4 @@ Apple M2 (4P + 4E çekirdek), GCC 16.2.0, macOS 15.6.1, şarjda ve Düşük Gü�
 | 4 | 0,0177 | 3,55 | 49,950000 | 99,9 |
 | 8 | 0,0110 | 5,72 | 49,950000 | 99,9 |
 
-Sonuç her thread sayısında seri sürümle aynı çıktı. Ham çıktılar `olcum_sonuclari.txt` dosyasında.
+Sonuç her thread sayısında seri sürümle aynı çıktı. Ham çıktılar `olcum_sonuclari.txt` dosyasında bulunuyor.
