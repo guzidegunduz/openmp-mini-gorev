@@ -1,0 +1,10 @@
+thread=1  ortalama=49.950000  enbuyuk=99.9  sure=0.0629 s
+thread=2  ortalama=49.950000  enbuyuk=99.9  sure=0.0333 s
+thread=4  ortalama=49.950000  enbuyuk=99.9  sure=0.0177 s
+thread=8  ortalama=49.950000  enbuyuk=99.9  sure=0.0110 s
+
+thread=1  ortalama=49.950000  enbuyuk=99.9  sure=0.0630 s
+thread=2  ortalama=49.950000  enbuyuk=99.9  sure=0.0330 s
+thread=4  ortalama=49.950000  enbuyuk=99.9  sure=0.0177 s
+thread=8  ortalama=49.950000  enbuyuk=99.9  sure=0.0126 s
+
